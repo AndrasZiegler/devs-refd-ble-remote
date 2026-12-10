@@ -37,7 +37,7 @@ jobs:
           echo "Current branch: $(git rev-parse --abbrev-ref HEAD)"
           echo "Current commit: $(git rev-parse HEAD)"
       - name: Check Code Convention
-        uses: SiliconLabsSoftware/devs-coding-convention-tool@master
+        uses: SiliconLabsSoftware/devs-coding-convention-tool@feature/native-runner-uncrustify-0.84 # testing devs-coding-convention-tool#22
         with:
           exclude-regex: '.*lis2d(e|w)12_reg\.(c|h)'
           codespell-ignore-words: "ths,_ths,.ths"
